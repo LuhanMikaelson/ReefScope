@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "ReefScope: AI-Powered Coral Reef Health Assessment"
+authors:
+  - family-names: Mikaelson
+    given-names: Luhan
+    email: luhan.mikaelson@gmail.com
+    orcid: ""
+  - family-names: Dibaee
+    given-names: Taniya
+    alias: Taniya-Diba
+  - family-names: Mitriakhin
+    given-names: Ivan
+    alias: ivan-mitriakhin
+date-released: 2026-06-04
+version: "1.2.0"
+license: MIT
+repository-code: https://github.com/LuhanMikaelson/ReefScope
+abstract: >
+  ReefScope is a full-stack web application for AI-powered coral reef
+  health assessment. It uses a SegFormer-B2 model trained on the
+  Coralscapes dataset to perform semantic segmentation of underwater
+  survey images, classifying 39 benthic categories and producing
+  weighted health scores with PDF, CSV, and JSON report export.
+keywords:
+  - coral reef
+  - marine biology
+  - semantic segmentation
+  - deep learning
+  - SegFormer
+  - health assessment
